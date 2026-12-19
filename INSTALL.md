@@ -1,12 +1,14 @@
 # Install LanLink on two Windows PCs
 
-LanLink runs as one file. You do not need Python to use the download from **Releases**.
+The setup program installs LanLink, adds a Start Menu shortcut, and provides an uninstaller. You do not need Python.
 
 ## 1. Download the app
 
-1. Open this repository's **Releases** page.
-2. Open the latest release and download `LanLink.exe` under **Assets**.
-3. Copy `LanLink.exe` to a folder on **both** Windows PCs. Double-click it to open it. Windows may show a publisher warning because the app is unsigned.
+1. Open this repository's [latest release](https://github.com/LameXDo/lanlink/releases/latest).
+2. Download `LanLink-Setup.exe` under **Assets** on **both** Windows PCs.
+3. Run the setup program on each PC. It installs LanLink for your Windows account and adds a Start Menu shortcut. Windows may show a publisher warning because the installer is unsigned.
+
+If you prefer an app that does not install, download `LanLink.exe` from the same release instead.
 
 ## 2. Choose your network
 
@@ -39,3 +41,5 @@ New-NetFirewallRule -DisplayName "LanLink" -Direction Inbound -Action Allow -Pro
 ```
 
 LanLink works in the current Windows user session. Windows sign-in and UAC secure screens cannot be controlled.
+
+To remove LanLink, open Windows **Settings → Apps → Installed apps → LanLink → Uninstall**.

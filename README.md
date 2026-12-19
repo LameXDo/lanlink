@@ -2,7 +2,7 @@
 
 LanLink is a free, local Windows remote desktop app. The same app runs on the PC you share and the PC you use to connect. It has no account, subscription, or session timer. It connects directly over a local network or a Tailscale network.
 
-**New user?** Follow the [installation tutorial](INSTALL.md). Download the ready-to-run Windows app from the repository's **Releases** page.
+**New user?** Follow the [installation tutorial](INSTALL.md). Download `LanLink-Setup.exe` from the [latest release](https://github.com/LameXDo/lanlink/releases/latest). A portable `LanLink.exe` is also available.
 
 ## Use it
 

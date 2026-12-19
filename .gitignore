@@ -4,6 +4,7 @@ build/
 dist/
 *.spec
 LanLink.exe
+LanLink-Setup.exe
 .venv/
 host.crt
 host.key
