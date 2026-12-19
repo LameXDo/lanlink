@@ -1,0 +1,4 @@
+Pillow>=13.0,<14
+mss>=10.2,<11
+cryptography>=51.0,<52
+pyinstaller>=6.22,<7
